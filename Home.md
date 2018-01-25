@@ -13,7 +13,7 @@ Leadership
 * Secretary: Jeff Elkner, jeff.elkner@gmail.com
 
 Communications:
- - Slack channel - #bat-ifoundadog
+ - Slack channel - #bat-ifoundadog on cfa.slack.com
  - Google Group - https://groups.google.com/a/codeforamerica.org/forum/#!forum/bat-ifoundadog
 
 Collaboration:
